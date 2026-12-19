@@ -1,0 +1,173 @@
+README.md
+  s_307070c35c97b7::t_e8c15ee455c8db 17-79
+  s_307070c35c97b7::t_1df274477c1c94 14-16
+  s_23a98b495323cc::t_6a8b8ccc74a578 1-13
+templates/html/fragments/row-slide2-matrix-no-bq.html
+  s_23a98b495323cc::t_88e4be690e799f 1
+  s_23a98b495323cc::t_88b8a29b91396b 2-4
+  s_23a98b495323cc::t_a48af356e0d2c9 5-8
+scripts/fill_stability_report.py
+  s_23a98b495323cc::t_28fe0c94875c7b 23-31
+  s_23a98b495323cc::t_784258baac7956 542
+  s_23a98b495323cc::t_352a9f6968ba61 499-501
+  s_23a98b495323cc::t_cbc30ab6eeadc2 20-22
+  s_23a98b495323cc::t_964aee063b3f05 32-34,496-498
+  s_23a98b495323cc::t_9ebe055d21000f 502-504,539-541
+  s_23a98b495323cc::t_dd0d42cb9a0e3e 543-545
+  s_23a98b495323cc::t_4bc0cba8fa931b 1-19,35-495,505-538,546-1299
+templates/html/fragments/block-bq-panel-enabled.html
+  s_23a98b495323cc::t_e02d1bfcb4a8f1 1
+prompts/release-intelligence-gate.md
+  s_23a98b495323cc::t_ac557d50874283 71
+  s_23a98b495323cc::t_5117c2b04170b2 68-70
+  s_23a98b495323cc::t_9ac10367861165 72-74
+  s_23a98b495323cc::t_00fd1fd199f62b 1-67,75-156
+templates/html/fragments/natco-panel.html
+  s_23a98b495323cc::t_ce4f26738db1df 3-4
+  s_23a98b495323cc::t_7a342930e75e25 1-2
+  s_23a98b495323cc::t_5b3054aa9dbea3 5-7
+  s_23a98b495323cc::t_036edc7bfe9b31 8-26
+.cursor/skills/release-intelligence/html-contract.md
+  s_23a98b495323cc::t_231459626a1fb7 185-189
+  s_23a98b495323cc::t_b8a3cb386ce4ae 159-161
+  s_23a98b495323cc::t_6ad97ddcfb4859 46
+  s_23a98b495323cc::t_ac060b2204927c 43-45
+  s_23a98b495323cc::t_c10986a86372be 47-49,156-158
+  s_23a98b495323cc::t_9721100c24454e 162-164,182-184
+  s_23a98b495323cc::t_7dbb7899dc3847 190-192
+  s_23a98b495323cc::t_7848b77ecb42b1 1-42,50-155,165-181,193-257
+templates/html/fragments/block-bq-panel-disabled.html
+  s_23a98b495323cc::t_efbc1b7dda7868 1
+.cursor/skills/internal-release-intelligence/SKILL.md
+  s_23a98b495323cc::t_562ec21e683ba1 74-111
+  s_23a98b495323cc::t_a10a7404d461f7 11-12
+  s_23a98b495323cc::t_837be86c5e803e 8-10
+  s_23a98b495323cc::t_b41733fc4fc6ce 13-15,71-73
+  s_23a98b495323cc::t_ee7f302eee5fc6 112-114
+  s_23a98b495323cc::t_262ac336abfccc 1-7,16-70,115-130
+.cursor/skills/release-intelligence-guardrails/SKILL.md
+  s_23a98b495323cc::t_4ba4220f3779a2 80
+  s_23a98b495323cc::t_3e530b44f6466c 46
+  s_23a98b495323cc::t_b4b28dc021abb3 79
+  s_23a98b495323cc::t_b2ed978bca4a86 43-45
+  s_23a98b495323cc::t_34477ca1cc8d90 47-49,76-78
+  s_23a98b495323cc::t_c16c7ef30bc153 81-83
+  s_23a98b495323cc::t_f9359f1eeafe72 1-42,50-75,84-102
+.gitignore
+  s_23a98b495323cc::t_9fcaeba307557d 14-24
+  s_23a98b495323cc::t_056ef6285ceeed 11-13
+  s_23a98b495323cc::t_70a0a17a94f010 1-10
+.cursor/skills/release-intelligence/SKILL.md
+  s_23a98b495323cc::t_544e1c727eadff 64
+  s_23a98b495323cc::t_79ef386470a829 61-63
+  s_23a98b495323cc::t_caa539e4b60a9d 65-67
+  s_23a98b495323cc::t_40cfe40187e0c3 1-60,68-84
+templates/html/fragments/row-slide2-matrix-bq.html
+  s_23a98b495323cc::t_1ba61e1967c987 1
+  s_23a98b495323cc::t_59ab0d1b4110f5 2-4
+  s_23a98b495323cc::t_2b046e3223ed20 5-8
+.cursor/skills/crashlytics-jira-defects/SKILL.md
+  s_23a98b495323cc::t_cb3fa90f5412bb 1-184
+.cursor/skills/firebase-app-catalog/SKILL.md
+  s_23a98b495323cc::t_57a6e9bbf0c6be 1-148
+.github/workflows/ci.yml
+  s_23a98b495323cc::t_d975a2da693ef7 1-23
+Evals/McpUseMetric.py
+  s_23a98b495323cc::t_cd38aa9d396a61 1-246
+SETUP-FOR-TEAMMATES.md
+  s_23a98b495323cc::t_d940bc505a6282 1-159
+config/apps-internal.yml
+  s_23a98b495323cc::t_6be419d27f6cd2 1-167
+config/apps.yml
+  s_23a98b495323cc::t_372a122b77ce4c 1-66
+config/bigquery.yml
+  s_23a98b495323cc::t_edc1d1073e0c22 1-127
+config/jira.yml
+  s_23a98b495323cc::t_f6c9e8e1236ed2 1-110
+mcp/bigquery_server.py
+  s_23a98b495323cc::t_8ac7582f85d343 1-945
+mcp/crashlytics_server.py
+  s_23a98b495323cc::t_6ef57d823e6773 1-2789
+mcp/jira_server.py
+  s_23a98b495323cc::t_d5c066ccce37ba 1-244
+mcp/pyproject.toml
+  s_23a98b495323cc::t_cc20ff757db26d 1-20
+mcp/uv.lock
+  s_23a98b495323cc::t_b085eb601271a5 1-1388
+pyproject.toml
+  s_23a98b495323cc::t_491b03099a891a 1-28
+templates/html/fragments/block-device-os-crashlytics.html
+  s_23a98b495323cc::t_3f10d84e36d881 1-7
+templates/html/fragments/block-panel-fatals.html
+  s_23a98b495323cc::t_6428dd6b0e52fa 1-8
+templates/html/fragments/block-slide1-fatal-natco-summary.html
+  s_23a98b495323cc::t_0ec368f4c2a0f5 1-15
+templates/html/fragments/block-slide1-table1-internal-fatals.html
+  s_23a98b495323cc::t_1ef7d76f1a497f 1-12
+templates/html/fragments/block-slide1-table1-prod.html
+  s_23a98b495323cc::t_5fdab82fdcd08e 1-10
+templates/html/fragments/block-slide1-table2.html
+  s_23a98b495323cc::t_9a6fc02cec4ce0 1-10
+templates/html/fragments/block-slide1-table3.html
+  s_23a98b495323cc::t_6feb0880b7c60b 1-12
+templates/html/fragments/block-top-affected-devices.html
+  s_23a98b495323cc::t_6a90488657de85 1-14
+templates/html/fragments/row-device-os.html
+  s_23a98b495323cc::t_5291641c9eecbe 1-4
+templates/html/fragments/row-fresh-empty.html
+  s_23a98b495323cc::t_c30f3b8d18f531 1-4
+templates/html/fragments/row-issue-slide2.html
+  s_23a98b495323cc::t_376f6f669af941 1-9
+templates/html/fragments/row-slide1-cross-scope.html
+  s_23a98b495323cc::t_4b6cc5f2720ee5 1-7
+templates/html/fragments/row-slide1-scope.html
+  s_23a98b495323cc::t_b8882aff6a69ef 1-8
+templates/html/fragments/row-slide1-table3.html
+  s_23a98b495323cc::t_1d0257c8fd393d 1-9
+templates/html/fragments/row-top-affected-device.html
+  s_23a98b495323cc::t_ab21963bb920c3 1-6
+templates/html/fragments/slide1.html
+  s_23a98b495323cc::t_583883c219bb4d 1-20
+templates/html/fragments/slide2.html
+  s_23a98b495323cc::t_49211c2c70bbd0 1-27
+templates/html/stability-report-base.html
+  s_23a98b495323cc::t_4d84c156a14248 1-184
+tests/conftest.py
+  s_23a98b495323cc::t_02fbcee30d3fca 1-22
+tests/fixtures/bundle_at_internal_min.json
+  s_23a98b495323cc::t_c3d8bb9bec7131 1-62
+tests/test_console_uri.py
+  s_23a98b495323cc::t_9c297c40165992 1-56
+tests/test_fill_helpers.py
+  s_23a98b495323cc::t_016a396ea416dc 1-193
+tests/test_fill_report.py
+  s_23a98b495323cc::t_8467dbbe107e43 1-30
+tests/test_parse_device_groups.py
+  s_23a98b495323cc::t_e985790ac2482a 1-111
+uv.lock
+  s_23a98b495323cc::t_7bac30939cbdc9 1-1932
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c5035b241e596fc03cbdfdba04a1a73c180b20c1",
+  "prompts": {},
+  "sessions": {
+    "s_23a98b495323cc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0dc49fb4-89db-4563-a4b6-8b41d0d3bbd6",
+        "model": "auto-smart"
+      },
+      "human_author": "Avishekpatro <Avishekpatro@users.noreply.github.com>"
+    },
+    "s_307070c35c97b7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7b594ac7-d1f5-4fc4-8215-270b94644486",
+        "model": "default"
+      },
+      "human_author": "Avishekpatro <Avishekpatro@users.noreply.github.com>"
+    }
+  }
+}
