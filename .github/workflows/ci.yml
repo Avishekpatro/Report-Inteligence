@@ -47,5 +47,4 @@ jobs:
           if: failure()
           run: | 
             echo "Report template not found"
-            exit 1
 
