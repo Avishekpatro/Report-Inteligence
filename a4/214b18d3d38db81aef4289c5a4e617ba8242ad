@@ -1,0 +1,20 @@
+.github/workflows/ci.yml
+  s_23a98b495323cc::t_518b6481241331 6-21,27,29
+  s_23a98b495323cc::t_5d2985c8441dc5 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a4214b18d3d38db81aef4289c5a4e617ba8242ad",
+  "prompts": {},
+  "sessions": {
+    "s_23a98b495323cc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0dc49fb4-89db-4563-a4b6-8b41d0d3bbd6",
+        "model": "auto-smart"
+      },
+      "human_author": "Avishekpatro <Avishekpatro@users.noreply.github.com>"
+    }
+  }
+}
