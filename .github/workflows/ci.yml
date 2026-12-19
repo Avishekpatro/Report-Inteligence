@@ -1,18 +1,32 @@
 name: CI
 
-on:
-  push:
-    branches: [main, master]
-  pull_request:
+on: push
 
 jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install ruff
+        run: pip install ruff
+
+      - name: Run ruff
+        run: ruff check .
+
   test:
     name: pytest (offline)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        name: Checkout code
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -21,3 +35,17 @@ jobs:
 
       - name: Run offline tests
         run: pytest
+    
+    reports:
+      name: Reports
+      runs-on: ubuntu-latest
+      steps:
+        -uses: actions/checkout@v6
+        
+        - name: Validate report templates
+          run: test -f stability_report/templates/html/stability-report-base.html
+          if: failure()
+          run: | 
+            echo "Report template not found"
+            exit 1
+
