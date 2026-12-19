@@ -1,0 +1,127 @@
+# BigQuery catalog: app alias → GCP project + export tables
+# Report path: BQ KPIs / top devices are embedded inside crashlytics_stability_bundle
+# when enabled: true (G-MCP-4 — do NOT call bigquery_get_report_metrics separately for the same report).
+# Standalone bigquery_* tools are for debug / ad-hoc SQL only.
+# Enable more NatCos when Firebase export is on — not limited to HU.
+# project_id is passed per tool call or resolved from app_alias — never hardcoded in MCP env.
+# Table names follow Firebase export convention: {package_with_underscores}_{PLATFORM}
+
+defaults:
+  datasets:
+    crashlytics: firebase_crashlytics
+    sessions: firebase_sessions
+  table_suffix:
+    android: ANDROID
+    ios: IOS
+  realtime_suffix: _REALTIME
+  realtime_max_hours: 72
+  # Daily trend bucketing — UTC calendar days
+  report_timezone: UTC
+  # KPI list for docs/agents — see _extract_report_kpis() in bigquery_server.py
+  report_kpis:
+    - adoption_pct_1h
+    - crash_free_users_pct
+    - crash_free_sessions_pct
+    - total_fatal_events
+    - impacted_users
+  # HTML report user KPI row — never include total_fatal_events alongside Firebase version totals.
+  html_kpis:
+    - adoption_pct_1h
+    - crash_free_users_pct
+    - crash_free_sessions_pct
+    - impacted_users
+  derived_kpis:
+    - total_fatal_events
+
+apps:
+  hu-live-android:
+    enabled: true
+    project_id: onetv-android-live
+    platform: android
+    package: hu.telekom.telekomtv
+    tables:
+      crashes: hu_telekom_telekomtv_ANDROID
+      sessions: hu_telekom_telekomtv_ANDROID
+      crashes_realtime: hu_telekom_telekomtv_ANDROID_REALTIME
+      sessions_realtime: hu_telekom_telekomtv_ANDROID_REALTIME
+
+  mk-mobile:
+    enabled: false
+    project_id: mk-live-external
+    platform: android
+    package: mk.telekom.telekomtv
+    tables:
+      crashes: mk_telekom_telekomtv_ANDROID
+      sessions: mk_telekom_telekomtv_ANDROID
+
+  mk-ios:
+    enabled: false
+    project_id: mk-live-external
+    platform: ios
+    package: mk.telekom.telekomtv
+    tables:
+      crashes: mk_telekom_telekomtv_IOS
+      sessions: mk_telekom_telekomtv_IOS
+
+  at-live-android:
+    enabled: false
+    project_id: otv-live-a2d74
+    platform: android
+    package: at.tmobile.android.magentatv
+    tables:
+      crashes: at_tmobile_android_magentatv_ANDROID
+      sessions: at_tmobile_android_magentatv_ANDROID
+
+  at-live-ios:
+    enabled: false
+    project_id: otv-live-a2d74
+    platform: ios
+    package: at.tmobile.ios.magentatv
+    tables:
+      crashes: at_tmobile_ios_magentatv_IOS
+      sessions: at_tmobile_ios_magentatv_IOS
+
+  hr-live-ios:
+    enabled: false
+    project_id: hr-live-external
+    platform: ios
+    package: hr.telekom.ios.maxtvp
+    tables:
+      crashes: hr_telekom_ios_maxtvp_IOS
+      sessions: hr_telekom_ios_maxtvp_IOS
+
+  me-live-android:
+    enabled: false
+    project_id: me-live-external
+    platform: android
+    package: me.telekom.magentatv
+    tables:
+      crashes: me_telekom_magentatv_ANDROID
+      sessions: me_telekom_magentatv_ANDROID
+
+  me-live-ios:
+    enabled: false
+    project_id: me-live-external
+    platform: ios
+    package: me.telekom.ios.magentatv
+    tables:
+      crashes: me_telekom_ios_magentatv_IOS
+      sessions: me_telekom_ios_magentatv_IOS
+
+  pl-live-android:
+    enabled: false
+    project_id: pl-ios-external
+    platform: android
+    package: com.pl.tmobile.magentatv
+    tables:
+      crashes: com_pl_tmobile_magentatv_ANDROID
+      sessions: com_pl_tmobile_magentatv_ANDROID
+
+  pl-live-ios:
+    enabled: false
+    project_id: pl-ios-external
+    platform: ios
+    package: pl.tmobile.ios.magentatv
+    tables:
+      crashes: pl_tmobile_ios_magentatv_IOS
+      sessions: pl_tmobile_ios_magentatv_IOS

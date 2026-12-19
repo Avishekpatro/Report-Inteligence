@@ -1,0 +1,66 @@
+# Live External app map — NatCo → platform (same style as apps-internal.yml).
+# Required: project_id, app_name, package (or bundle_id).
+# Optional: alias — only when it differs from "{natco}-live-{platform}" (BQ / legacy).
+# app_id is live-resolved at report time. Internal apps → apps-internal.yml.
+
+natcos:
+  AT:
+    android:
+      project_id: otv-live-a2d74
+      app_name: OTV AT Android
+      package: at.tmobile.android.magentatv
+    ios:
+      project_id: otv-live-a2d74
+      app_name: OTV-AT-NatcoStore
+      package: at.tmobile.ios.magentatv
+
+  HU:
+    android:
+      project_id: onetv-android-live
+      app_name: Telekom TV GO
+      package: hu.telekom.telekomtv
+
+  PL:
+    android:
+      project_id: pl-ios-external
+      app_name: MagentaTV – Polska
+      package: com.pl.tmobile.magentatv
+    ios:
+      project_id: pl-ios-external
+      app_name: MagentaTV - Polska
+      package: pl.tmobile.ios.magentatv
+
+  HR:
+    ios:
+      project_id: hr-live-external
+      app_name: MAXtv+
+      package: hr.telekom.ios.maxtvp
+
+  MK:
+    android:
+      project_id: mk-live-external
+      app_name: OneTV Android Mobile
+      package: mk.telekom.telekomtv
+      alias: mk-mobile   # BigQuery key (not mk-live-android)
+    ios:
+      project_id: mk-live-external
+      app_name: Magenta TV
+      package: mk.telekom.telekomtv
+
+  ME:
+    android:
+      project_id: me-live-external
+      app_name: Magenta TV ME
+      package: me.telekom.magentatv
+    ios:
+      project_id: me-live-external
+      app_name: Magenta TV ME
+      package: me.telekom.ios.magentatv
+
+platform_support:
+  AT: [android, ios]
+  HU: [android]
+  PL: [android, ios]
+  HR: [ios]
+  MK: [android, ios]
+  ME: [android, ios]

@@ -1,0 +1,26 @@
+<!-- Repeat per NatCo on slide 2.
+     Internal: leave fatal section empty (all fatals on slide 1). Prod: include panel fatals block.
+     New fatals (last 3d) live only on slide 1 table 3 — not repeated per panel.
+     No User KPI / crash-free BQ block. -->
+<details class="natco-panel">
+  <summary>
+    <span class="natco-panel__code">{{NATCO_CODE}}</span>
+    <span class="natco-panel__meta">{{PANEL_META}}</span>
+    <span class="natco-panel__toggle" aria-hidden="true">+</span>
+  </summary>
+  <div class="natco-panel__body">
+
+    {{FATAL_SECTION}}
+
+    {{DEVICE_SECTION}}
+
+    <p class="panel__head panel__head--tight">{{ANR_HEAD}}</p>
+    <table class="matrix compact">
+      <thead><tr><th>#</th><th>Issue</th><th>Status</th>{{ISSUE_BUILDS_HEADER}}<th class="num">Events</th><th class="num">Users</th></tr></thead>
+      <tbody>
+        {{ANR_ROWS}}
+      </tbody>
+    </table>
+
+  </div>
+</details>

@@ -1,0 +1,24 @@
+# Service account keys — never commit
+service_account_auth_hu.json
+service.json
+*.json
+!mcp/cursor-mcp.example.json
+!tests/fixtures/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+mcp/.venv/
+
+# Local / IDE / generated
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.deepeval/
+.tmp/
+html-reports/
+*.pptx
+*.pdf

@@ -1,0 +1,27 @@
+<p class="kicker">{{SLIDE2_KICKER}}</p>
+<h2>{{SLIDE2_TITLE}}</h2>
+{{SLIDE2_LEAD_HTML}}
+
+<table class="matrix compact">
+  <thead>
+    <tr>
+      <th>{{MATRIX_SCOPE_COLUMN}}</th>{{MATRIX_SECOND_TH}}
+      <th>Top issue</th><th class="num">Top issue share</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{SUMMARY_MATRIX_ROWS}}
+  </tbody>
+</table>
+
+<div class="accordions__toolbar">
+  <button type="button" class="accordions__btn" id="expandAll">Expand all</button>
+  <button type="button" class="accordions__btn" id="collapseAll">Collapse all</button>
+</div>
+
+<div class="accordions" id="natcoAccordions">
+  {{PANELS}}
+</div>
+
+{{SKIPPED_CALLOUT_HTML}}
+<p class="coverage-foot">Generated {{GENERATED_DATE}} · {{FOOTER_NOTE}}</p>

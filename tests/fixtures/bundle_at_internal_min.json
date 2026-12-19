@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "catalog": "internal",
+    "platform": "android",
+    "interval_start": "2026-04-21T00:00:00Z",
+    "interval_end": "2026-07-20T00:00:00Z",
+    "natcos": ["AT"],
+    "env_tiers": ["Prod"],
+    "versions": ["1470"]
+  },
+  "cells": [
+    {
+      "natco": "AT",
+      "env_tier": "Prod",
+      "platform": "android",
+      "catalog": "internal",
+      "app_alias": "at-onetv-android",
+      "app_id": "1:815458974522:android:test",
+      "project_id": "at-onetv-android",
+      "version_requested": "1470",
+      "version_resolved": "2.0.1470",
+      "version_builds": ["2.0.1470 (15740)"],
+      "version_resolution": "internal_all_builds",
+      "fatals": 10,
+      "anrs": 2,
+      "share_pct": null,
+      "top_issues_fatal": [
+        {
+          "id": "aabbccddeeff00112233445566778899",
+          "title": "com.example.Foo.bar",
+          "subtitle": "java.lang.NullPointerException",
+          "state": "OPEN",
+          "status": "OPEN",
+          "events": 10,
+          "users": 3,
+          "uri": "https://console.firebase.google.com/project/at-onetv-android/crashlytics/app/android:test/issues/aabbccddeeff00112233445566778899",
+          "builds_label": "15740"
+        }
+      ],
+      "top_issues_anr": [],
+      "issue_states": ["OPEN", "CLOSED"],
+      "device_os": [
+        {
+          "device": "Google Pixel 6",
+          "os": "Android 14",
+          "events": 4
+        }
+      ],
+      "device_os_source": "crashlytics_nested_filters",
+      "bq_enabled": false,
+      "bq_kpis": null,
+      "fresh_3d": [],
+      "data_gaps": []
+    }
+  ],
+  "data_gaps": [],
+  "fetch_stats": {
+    "api_calls": 1,
+    "cells_ok": 1,
+    "cells_failed": 0
+  }
+}

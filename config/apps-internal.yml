@@ -1,0 +1,167 @@
+# Internal Firebase app map — QA / Preprod / Prod per NatCo
+# Map: project_id + package/bundle_id.
+# app_id is not stored here; Crashlytics MCP live-resolves it at report time.
+#
+# Debug preference (Android internal): at resolve time MCP tries debug packages
+# first (package_debug, or auto …prod → …prodDebug), then the non-debug package.
+# Optional keys: package_debug, app_name_debug, package_fallback.
+#
+# iOS: OneTV Internal projects (all 6 NatCos) — tiers QA / Preprod / Prod from
+#      bundle_id *.qa / *.preprod / *.production (Staging/UAT/ND variants omitted).
+#
+# Resolved by mcp/crashlytics_server.py (catalog: internal)
+# Prod Live External apps remain in config/apps.yml
+
+defaults:
+  env_tiers: [QA, Preprod, Prod]
+
+natcos:
+  AT:
+    android:
+      project_id: at-onetv-android
+      tiers:
+        QA:
+          app_name: OTV-Q-AT
+          package: com.telekom.onetv.at.test
+        Preprod:
+          # Pre-D is the debug-track app (package has no "Debug" suffix)
+          app_name: OTV-Pre-D-AT
+          package: com.telekom.onetv.at.preprod
+        Prod:
+          app_name: OTV-Prod-AT
+          app_name_debug: OTV-Prod-D-AT
+          package: com.telekom.onetv.at.prod
+          package_debug: com.telekom.onetv.at.prodDebug
+    ios:
+      project_id: onetv-at-preprod-internal
+      tiers:
+        QA:
+          app_name: OneTv AT QA
+          bundle_id: com.dtdl.onetv.at.qa
+        Preprod:
+          app_name: OneTV AT Preprod
+          bundle_id: com.dtdl.onetv.at.preprod
+        Prod:
+          app_name: OneTV AT Production
+          bundle_id: com.dtdl.onetv.at.production
+
+  HU:
+    android:
+      project_id: onetv-907a4
+      tiers:
+        QA:
+          app_name: OTV-T-HU
+          package: com.telekom.onetv.hu.test
+        Preprod:
+          app_name: OTV-Pre-D-HU
+          package: com.telekom.onetv.hu.preprod
+        Prod:
+          app_name: OTV-Prod-HU
+          app_name_debug: OTV-Prod-D-HU
+          package: com.telekom.onetv.hu.prod
+          package_debug: com.telekom.onetv.hu.prodDebug
+    ios:
+      project_id: onetv-hu-internal
+      tiers:
+        QA:
+          app_name: HU QA
+          bundle_id: com.dtdl.onetv.hu.qa
+        Preprod:
+          app_name: HU Preprod
+          bundle_id: com.dtdl.onetv.hu.preprod
+        Prod:
+          app_name: OneTV HU production
+          bundle_id: com.dtdl.onetv.hu.production
+
+  PL:
+    android:
+      project_id: pl-onetv-android
+      tiers:
+        QA:
+          app_name: OTV-T-PL
+          package: com.telekom.onetv.pl.test
+        Preprod:
+          app_name: OTV-Pre-D-PL
+          package: com.telekom.onetv.pl.preprod
+        Prod:
+          app_name: OTV-Prod-PL
+          app_name_debug: OTV-Prod-D-PL
+          package: com.telekom.onetv.pl.prod
+          package_debug: com.telekom.onetv.pl.prodDebug
+    ios:
+      project_id: onetv-pl-internal-8acd1
+      tiers:
+        QA:
+          app_name: PL QA
+          bundle_id: com.dtdl.onetv.pl.qa
+        Preprod:
+          app_name: PL Preprod
+          bundle_id: com.dtdl.onetv.pl.preprod
+        Prod:
+          app_name: PL Production
+          bundle_id: com.dtdl.onetv.pl.production
+
+  HR:
+    android:
+      project_id: hr-onetv-android
+      tiers:
+        QA:
+          app_name: OTV-QA-HR
+          package: com.telekom.onetv.hr.test
+        Preprod:
+          app_name: OTV-Pre-D-HR
+          package: com.telekom.onetv.hr.preprod
+        Prod:
+          app_name: OTV-Prod-HR
+          app_name_debug: OTV-Prod-D-HR
+          package: com.telekom.onetv.hr.prod
+          package_debug: com.telekom.onetv.hr.prodDebug
+    ios:
+      project_id: onetv-hr-internal
+      tiers:
+        QA:
+          app_name: OneTV HR QA
+          bundle_id: com.dtdl.onetv.hr.qa
+        Preprod:
+          app_name: OneTV HR Preprod
+          bundle_id: com.dtdl.onetv.hr.preprod
+        Prod:
+          app_name: OneTV HR Production
+          bundle_id: com.dtdl.onetv.hr.production
+
+  MK:
+    ios:
+      project_id: onetv-mk-internal
+      tiers:
+        QA:
+          app_name: MK QA
+          bundle_id: com.dtdl.onetv.mk.qa
+        Preprod:
+          app_name: MK Preprod
+          bundle_id: com.dtdl.onetv.mk.preprod
+        Prod:
+          app_name: MK Production
+          bundle_id: com.dtdl.onetv.mk.production
+
+  ME:
+    ios:
+      project_id: onetv-me-internal
+      tiers:
+        QA:
+          app_name: ME QA
+          bundle_id: com.dtdl.onetv.me.qa
+        Preprod:
+          app_name: ME Preprod
+          bundle_id: com.dtdl.onetv.me.preprod
+        Prod:
+          app_name: ME Production
+          bundle_id: com.dtdl.onetv.me.production
+
+# Platform availability (for data_gaps when user requests unsupported combo)
+platform_support:
+  AT: [android, ios]
+  HU: [android, ios]
+  PL: [android, ios]
+  HR: [android, ios]
+  MK: [ios]
+  ME: [ios]

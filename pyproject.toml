@@ -1,0 +1,28 @@
+[project]
+name = "firebase-release-intelligence"
+version = "0.1.0"
+description = "Crashlytics Release Intelligence — HTML fill, configs, and offline tests"
+requires-python = ">=3.10"
+dependencies = [
+    "deepeval>=4.1.5",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+# Not a distributable package — configs/scripts/tests only.
+[tool.setuptools]
+packages = []
+py-modules = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+addopts = "-q"
