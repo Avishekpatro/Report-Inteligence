@@ -40,7 +40,7 @@ jobs:
       name: Reports
       runs-on: ubuntu-latest
       steps:
-        -uses: actions/checkout@v6
+        - uses: actions/checkout@v6
         
         - name: Validate report templates
           run: test -f stability_report/templates/html/stability-report-base.html
