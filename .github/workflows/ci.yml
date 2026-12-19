@@ -44,6 +44,8 @@ jobs:
         
         - name: Validate report templates
           run: test -f stability_report/templates/html/stability-report-base.html
+
+        - name: Check if report templates are found
           if: failure()
           run: | 
             echo "Report template not found"
